@@ -20,7 +20,7 @@ namespace ZombieSurvivalShooter
 
         int vidaJugador = 100;
         int velocidad = 10;
-        int balas = 10;
+        int balas = 20;
         int velocidadZ = 3;
         int score;
         int bossHits = 0;
